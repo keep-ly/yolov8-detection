@@ -1,0 +1,5 @@
+path: C:\Users\HW\Desktop\YOLO\project-2\picture-data\pic1  # 测试集根目录
+train: images  # 必须存在，可与val相同（实际评估时不用）
+val: images    # 测试集图片存放目录（根据你的实际结构填写，如图片直接在pic1下则填.）
+nc: 5          # 类别数（与训练时一致）
+names: ["bottled-water", "canned-drinks", "chips", "corn", "hanger"]  # 类别名称（与训练时一致）

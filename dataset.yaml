@@ -1,0 +1,10 @@
+names:
+- bottled-water
+- canned-drinks
+- chips
+- corn
+- hanger
+nc: 5
+path: C:\Users\HW\Desktop\YOLO\project-2\yolo_dataset
+train: train/images
+val: val/images
